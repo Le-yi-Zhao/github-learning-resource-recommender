@@ -1,0 +1,15 @@
+python-dotenv
+PyYAML
+requests
+pandas
+numpy
+scikit-learn
+networkx
+matplotlib
+streamlit
+tqdm
+torch
+torch-geometric
+pytest
+joblib
+seaborn

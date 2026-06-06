@@ -1,0 +1,90 @@
+github:
+  target_total_repos: 1200
+  repos_per_label: 400
+  min_stars: 5
+  readme_max_chars: 20000
+  request_timeout: 20
+  max_retries: 3
+
+labels:
+  - Data Structures
+  - Algorithms
+  - Machine Learning
+
+search_keywords:
+  Data Structures:
+    - data structures
+    - data-structures
+    - linked list
+    - binary tree
+    - heap
+    - hash table
+    - stack queue
+    - graph data structure
+    - tree implementation
+    - data structure tutorial
+    - data structure course
+    - data structure implementation
+    - AVL tree
+    - red black tree
+    - b-tree
+  Algorithms:
+    - algorithms
+    - sorting algorithms
+    - graph algorithms
+    - dynamic programming
+    - greedy algorithm
+    - algorithm practice
+    - algorithm tutorial
+    - algorithm implementation
+    - competitive programming
+    - coding interview
+    - leetcode solutions
+    - algorithm course
+    - search algorithms
+    - pathfinding algorithms
+  Machine Learning:
+    - machine learning
+    - ml
+    - deep learning
+    - neural network
+    - scikit-learn
+    - pytorch tutorial
+    - tensorflow tutorial
+    - machine learning tutorial
+    - ml projects
+    - deep learning projects
+    - computer vision
+    - natural language processing
+    - reinforcement learning
+
+features:
+  tfidf_max_features: 3000
+  use_metadata_features: true
+  use_sentence_bert: false
+  min_readme_length: 200
+
+graph:
+  repo_similarity_top_k: 10
+  repo_similarity_threshold: 0.2
+  add_reverse_edges: true
+
+training:
+  model: graphsage
+  hidden_dim: 256
+  num_layers: 3
+  dropout: 0.5
+  epochs: 200
+  learning_rate: 0.001
+  weight_decay: 0.001
+  seed: 42
+  early_stopping_patience: 20
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+recommendation:
+  default_top_k: 10
+  gnn_weight: 0.6
+  text_weight: 0.3
+  metadata_weight: 0.1
